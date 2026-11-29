@@ -221,6 +221,7 @@ __marimo__/
 .idea
 datasets/.complete
 notebooks/*/.ipynb_checkpoints
+notebooks/01_acquisition/.ipynb_checkpoints
 
 # Environment variables
 .env

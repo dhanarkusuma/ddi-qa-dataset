@@ -1110,8 +1110,6 @@ rxcui,name,aliases
 9071,quinine,"[{'name': 'quinina', 'source': ['DRUGBANK']}, {'name': 'chinin', 'source': ['DRUGBANK']}, {'name': 'chininum', 'source': ['DRUGBANK']}, {'name': ""6'-methoxycinchonidine"", 'source': ['DRUGBANK']}, {'name': 'chinine', 'source': ['DRUGBANK']}, {'name': '(-)-quinine', 'source': ['DRUGBANK', 'DRUGBANK']}, {'name': '(r)-(6-methoxyquinolin-4-yl)((2s,4s,8r)-8-vinylquinuclidin-2-yl)methanol', 'source': ['DRUGBANK']}, {'name': '(r)-(-)-quinine', 'source': ['DRUGBANK']}, {'name': '(8s,9r)-quinine', 'source': ['DRUGBANK']}]"
 9100,racemethionine,"[{'name': 'metionina', 'source': ['DRUGBANK']}, {'name': 'dl-methioninum', 'source': ['DRUGBANK']}, {'name': '(+-)-methionine', 'source': ['DRUGBANK']}, {'name': 'dl-methionine', 'source': ['DRUGBANK']}]"
 9143,ranitidine,"[{'name': 'ranitidina', 'source': ['DRUGBANK']}, {'name': 'ranitidinum', 'source': ['DRUGBANK']}]"
-9152,Rauwolfia alkaloids,[]
-9154,razoxane,[]
 9248,chymosin,[]
 9259,rescinnamine,"[{'name': 'trimethoxy cinnamoyl reserpate de methyl', 'source': ['DRUGBANK']}, {'name': '3,4,5-trimethoxycinnamoyl methyl reserpate', 'source': ['DRUGBANK']}]"
 9260,reserpine,"[{'name': '3,4,5-trimethoxybenzoyl methyl reserpate', 'source': ['DRUGBANK']}, {'name': 'reserpin', 'source': ['DRUGBANK']}, {'name': '(3beta,16beta,17alpha,18beta,20alpha)-11,17-dimethoxy-18-[(3,4,5-trimethoxybenzoyl)oxy]yohimban-16-carboxylic acid methyl ester', 'source': ['DRUGBANK']}, {'name': '(-)-reserpine', 'source': ['DRUGBANK']}]"
@@ -2443,7 +2441,6 @@ rxcui,name,aliases
 60451,delmopinol,[]
 60548,exenatide,"[{'name': 'exenatida', 'source': ['DRUGBANK']}, {'name': 'exendin 4', 'source': ['DRUGBANK']}, {'name': 'exendin-4', 'source': ['DRUGBANK']}, {'name': 'exenatide synthetic', 'source': ['DRUGBANK']}, {'name': 'synthetic exendin-4', 'source': ['DRUGBANK']}]"
 60819,bivalirudin,"[{'name': 'bivalirudina', 'source': ['DRUGBANK']}, {'name': 'bivalirudinum', 'source': ['DRUGBANK']}]"
-60842,reboxetine,"[{'name': 'reboxetina', 'source': ['DRUGBANK']}]"
 60906,tocamphyl,[]
 61148,somatropin,"[{'name': 'somatropina', 'source': ['DRUGBANK']}, {'name': 'growth hormone (human)', 'source': ['DRUGBANK']}, {'name': 'rhgh', 'source': ['DRUGBANK']}, {'name': 'hgh', 'source': ['DRUGBANK']}, {'name': 'somatropin recombinant', 'source': ['DRUGBANK']}, {'name': 'somatropin (rdna origin)', 'source': ['DRUGBANK']}, {'name': 'somatotropin human growth hormone', 'source': ['DRUGBANK']}, {'name': 'somatotropin human', 'source': ['DRUGBANK']}, {'name': 'somatotropin (human)', 'source': ['DRUGBANK']}, {'name': 'recombinant human growth hormone', 'source': ['DRUGBANK']}, {'name': 'human growth hormone', 'source': ['DRUGBANK']}, {'name': 'growth hormone', 'source': ['DRUGBANK']}, {'name': 'somatropin [rdna origin]', 'source': ['DRUGBANK']}]"
 61381,olanzapine,"[{'name': 'olanzapina', 'source': ['DRUGBANK']}, {'name': 'olanzapinum', 'source': ['DRUGBANK']}, {'name': '2-methyl-4-(4-methyl-1-piperazinyl)-10h-thieno[2,3-b][1,5]benzodiazepine', 'source': ['DRUGBANK']}, {'name': 'olanzapin', 'source': ['DRUGBANK']}]"
@@ -2551,7 +2548,6 @@ rxcui,name,aliases
 77674,octocrylene,"[{'name': 'octocrileno', 'source': ['DRUGBANK']}, {'name': 'octocrilenum', 'source': ['DRUGBANK']}, {'name': 'octocrilene', 'source': ['DRUGBANK']}]"
 77754,ferumoxsil,"[{'name': 'siloxane-coated superparamagnetic iron oxide', 'source': ['DRUGBANK']}]"
 78484,danaparoid,[]
-78678,Rauwolfia preparation,[]
 78902,sulfacytine,"[{'name': 'sulfacitina', 'source': ['DRUGBANK']}, {'name': 'sulfacitinum', 'source': ['DRUGBANK']}, {'name': '1-ethyl n4-sulfanilylcytosin', 'source': ['DRUGBANK']}, {'name': '1-ethyl-n-sulfanilylcytosine', 'source': ['DRUGBANK']}, {'name': 'sulfacitine', 'source': ['DRUGBANK']}]"
 78903,capreomycin,"[{'name': 'capreomicina', 'source': ['DRUGBANK']}]"
 78904,chlormadinone,[]
@@ -3222,7 +3218,6 @@ rxcui,name,aliases
 285167,Urtica urens homeopathic preparation,[]
 285168,Veratrum album preparation,[]
 285170,yellow jacket venom protein,[]
-285193,red clover preparation,[]
 285208,Arnica montana extract,"[{'name': 'arnica (arnica montana)', 'source': ['DRUGBANK']}, {'name': 'european arnica whole', 'source': ['DRUGBANK']}, {'name': ""leopard's bane whole"", 'source': ['DRUGBANK']}, {'name': 'mountain arnica', 'source': ['DRUGBANK']}, {'name': 'mountain arnica whole', 'source': ['DRUGBANK']}, {'name': 'mountain tobacco whole', 'source': ['DRUGBANK']}, {'name': 'mountain arnica extract', 'source': ['RXNORM']}, {'name': 'arnica montana whole extract', 'source': ['RXNORM']}]"
 285219,Apis mellifera preparation,[]
 285220,Chelidonium majus extract,"[{'name': 'chelidonium majus whole extract', 'source': ['RXNORM']}]"
@@ -3682,7 +3677,6 @@ rxcui,name,aliases
 851732,Acacia pollen extract,[]
 851736,coast maple pollen extract,"[{'name': 'acer macrophyllum pollen extract', 'source': ['RXNORM']}]"
 851740,box elder maple pollen extract,[]
-851744,red maple pollen extract,[]
 851866,silver maple pollen extract,[]
 851870,redtop grass pollen extract,"[{'name': 'agrostis gigantea pollen extract', 'source': ['RXNORM']}]"
 851874,hard maple pollen extract,[]
@@ -3694,7 +3688,6 @@ rxcui,name,aliases
 851902,tag alder pollen extract,[]
 851906,Bermuda grass pollen extract,"[{'name': 'ae-bermuda grass', 'source': ['DRUGBANK']}, {'name': 'allergen pack bermuda grass', 'source': ['DRUGBANK']}, {'name': 'allergenic extract, bermuda grass', 'source': ['DRUGBANK']}, {'name': 'allergenic extract,grass,bermuda', 'source': ['DRUGBANK']}, {'name': 'allergenic extract- bermuda grass cynodon dactylon', 'source': ['DRUGBANK']}, {'name': 'cynodon dactylon', 'source': ['DRUGBANK']}]"
 851910,white alder pollen extract,[]
-851914,red alder pollen extract,[]
 851918,meadow fescue grass pollen extract,[]
 851926,careless weed pollen extract,"[{'name': 'amaranthus palmeri pollen extract', 'source': ['RXNORM']}]"
 851930,redroot pigweed pollen extract,[]
@@ -3810,7 +3803,6 @@ rxcui,name,aliases
 852597,Utah juniper pollen extract,"[{'name': 'juniperus osteosperma pollen extract', 'source': ['RXNORM']}]"
 852601,Rocky Mountain juniper pollen extract,[]
 852605,Koelers grass pollen extract,"[{'name': 'standardized june grass pollen', 'source': ['DRUGBANK']}, {'name': 'koeleria macrantha pollen extract', 'source': ['RXNORM']}]"
-852609,red cedar pollen extract,[]
 852613,winterfat pollen extract,"[{'name': 'krascheninnikovia lanata pollen extract', 'source': ['RXNORM']}]"
 852617,karaya gum extract,"[{'name': 'kadaya', 'source': ['DRUGBANK']}]"
 852622,privet pollen extract,[]
@@ -3895,7 +3887,6 @@ rxcui,name,aliases
 867315,rabbit skin extract,[]
 867321,Rhodotorula rubra allergenic extract,[]
 867325,black locust pollen extract,[]
-867341,red imported fire ant allergenic extract,"[{'name': 'solenopsis invicta allergenic extract', 'source': ['RXNORM']}]"
 867349,Stemphylium solani allergenic extract,[]
 867353,queen palm pollen extract,[]
 867357,Trichophyton mentagrophytes allergenic extract,[]
@@ -4004,7 +3995,6 @@ rxcui,name,aliases
 895552,allspice allergenic extract,"[{'name': 'pimenta officinalis allergenic extract', 'source': ['RXNORM']}]"
 895574,apricot allergenic extract,"[{'name': 'prunus armeniaca allergenic extract', 'source': ['RXNORM']}]"
 895582,avocado allergenic extract,"[{'name': 'persea gratissima allergenic extract', 'source': ['RXNORM']}]"
-895588,red delicious apple allergenic extract,[]
 895919,spiny pigweed pollen extract,"[{'name': 'amaranthus spinosus pollen extract', 'source': ['RXNORM']}]"
 896038,malachite green,[]
 896135,short ragweed pollen extract,"[{'name': 'standardized short ragweed pollen allergenic extract', 'source': ['DRUGBANK']}, {'name': 'short ragweed pollen extracts', 'source': ['DRUGBANK']}]"
@@ -4099,7 +4089,6 @@ rxcui,name,aliases
 901307,sweet potato allergenic extract,"[{'name': 'ipomoea batatas allergenic extract', 'source': ['RXNORM']}]"
 901313,spearmint allergenic extract,"[{'name': 'mentha viridis allergenic extract', 'source': ['RXNORM']}]"
 901317,spinach allergenic extract,"[{'name': 'spinacia oleracea allergenic extract', 'source': ['RXNORM']}]"
-901329,red bell pepper allergenic extract,[]
 901337,rice allergenic extract,[]
 901346,tapioca starch allergenic extract,"[{'name': 'starch, pregelatinized tapioca', 'source': ['DRUGBANK']}, {'name': 'tapioca starch', 'source': ['DRUGBANK']}]"
 901351,flaxseed allergenic extract,[]
@@ -4172,7 +4161,6 @@ rxcui,name,aliases
 971932,oat allergenic extract,"[{'name': 'oats', 'source': ['DRUGBANK']}, {'name': 'oats preparation', 'source': ['DRUGBANK']}]"
 972037,duck allergenic extract,"[{'name': 'anas platyrhynchos allergenic extract', 'source': ['RXNORM']}]"
 972365,Penicillium roquefortii allergenic extract,[]
-972480,red currant allergenic extract,"[{'name': 'ribes rubrum allergenic extract', 'source': ['RXNORM']}]"
 972601,eggplant allergenic extract,[]
 972689,beef liver allergenic extract,[]
 973274,oyster allergenic extract,[]
@@ -4269,7 +4257,6 @@ rxcui,name,aliases
 1012134,sour cherry allergenic extract,"[{'name': 'prunus cerasus allergenic exract', 'source': ['RXNORM']}]"
 1012140,wheat bran allergenic extract,[]
 1012179,white kidney bean allergenic extract,"[{'name': 'phaseolus vulgaris (white) allergenic extract', 'source': ['RXNORM']}]"
-1012183,red kidney bean allergenic extract,[]
 1012190,navy kidney bean allergenic extract,[]
 1012534,melarsomine,[]
 1012890,Asarum europaeum extract,"[{'name': 'asarum europaeum whole extract', 'source': ['RXNORM']}]"
@@ -7260,7 +7247,6 @@ rxcui,name,aliases
 1366329,Oryza sativa whole extract,[]
 1366330,Pinus palustris leaf extract,[]
 1366331,Tagetes minuta flower oil,[]
-1366567,raxibacumab,[]
 1366627,steareth-30,[]
 1366664,glyceryl caprate,[]
 1366665,hesperetin laurate,[]
@@ -8888,7 +8874,6 @@ rxcui,name,aliases
 1483232,octyldodecyl oleate,[]
 1483262,spermidine,"[{'name': '1,5,10-triazadecane', 'source': ['DRUGBANK']}, {'name': '4-azaoctamethylenediamine', 'source': ['DRUGBANK']}, {'name': '4-azaoctane-1,8-diamine', 'source': ['DRUGBANK']}, {'name': 'n-(3-aminopropyl)-1,4-butane-diamine', 'source': ['DRUGBANK']}, {'name': 'n-(3-aminopropyl)butane-1,4-diamine', 'source': ['DRUGBANK']}, {'name': 'spermidin', 'source': ['DRUGBANK']}]"
 1483263,spermine,"[{'name': 'spermina', 'source': ['DRUGBANK']}, {'name': '4,9-diaza-1,12-dodecanediamine', 'source': ['DRUGBANK']}, {'name': '4,9-diazadodecane-1,12-diamine', 'source': ['DRUGBANK']}, {'name': 'musculamine', 'source': ['DRUGBANK']}, {'name': ""n,n'-bis(3-aminopropyl)-1,4-butanediamine"", 'source': ['DRUGBANK']}]"
-1483267,raw sugar,[]
 1483317,hypochlorite,"[{'name': 'hypochlorit', 'source': ['DRUGBANK']}]"
 1483422,cucumber seed oil,[]
 1483423,Eucalyptus radiata leaf oil,[]
@@ -10210,7 +10195,6 @@ rxcui,name,aliases
 1667210,arsenic trisulfide,[]
 1667211,lauramidopropyl hydroxysultaine,[]
 1667212,Menyanthes trifoliata leaf extract,[]
-1667222,rebaudioside A,[]
 1667261,Betula pendula wood extract,[]
 1667354,Pilocarpus microphyllus leaf extract,[]
 1667655,cariprazine,"[{'name': ""trans-n-{4-[2-[4-(2,3-dichlorophenyl)piperazine-1-yl]ethyl]cyclohexyl}-n',n'-dimethylurea hydrochloride"", 'source': ['DRUGBANK']}]"
@@ -11186,7 +11170,6 @@ rxcui,name,aliases
 1928529,Limonia acidissima bark extract,[]
 1928588,guselkumab,[]
 1928705,Oxalis stricta whole extract,[]
-1928707,red king crab preparation,"[{'name': 'king crab (paralithodes camtschaticus)', 'source': ['DRUGBANK']}, {'name': 'paralithodes camtschatica flesh', 'source': ['DRUGBANK']}, {'name': 'paralithodes camtschaticus flesh', 'source': ['DRUGBANK']}, {'name': 'paralithodes camtschaticus muscle', 'source': ['DRUGBANK']}, {'name': 'red king crab flesh', 'source': ['DRUGBANK']}]"
 1928891,glyceryl rosinate,[]
 1939310,oligopeptide-10,[]
 1939323,voxilaprevir,[]
@@ -11925,7 +11908,6 @@ rxcui,name,aliases
 2106996,magnesium aluminum silicate type IIA,[]
 2107059,Chaenomeles lagenaria fruit extract,[]
 2107063,Taxillus chinensis top extract,[]
-2107301,ravulizumab,[]
 2107302,"1,2,4-trihydroxybenzene",[]
 2107303,oleth-5-phosphate,[]
 2107304,microcrystalline cellulose 112,[]
@@ -13020,7 +13002,6 @@ rxcui,name,aliases
 2471304,octadecyl di-tert-butyl-4-hydroxyhydrocinnamate,[]
 2471430,Limosilactobacillus fermentum,"[{'name': 'l. fermentum', 'source': ['DRUGBANK']}, {'name': 'lactobacillus fermentum', 'source': ['RXNORM']}]"
 2471431,ocean perch preparation,[]
-2471704,Rattus norvegicus hair preparation,[]
 2471705,"glycerin 1,3-dimethyl ether",[]
 2471867,hydroxyethyl palmityl oxyhydroxypropyl palmitamide,[]
 2471868,Rosa X alba flower oil,[]
